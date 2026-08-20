@@ -29,8 +29,8 @@ index.js        - Server entry point
 
 ```bash
 # 1. Clone the repo
-git clone [FILL IN your repo URL]
-cd [FILL IN your repo folder name]
+git clone https://github.com/Msfay254/Stockquery-graphql-prototype
+cd Stockquery-graphql-prototype
 
 # 2. Install dependencies
 npm install
