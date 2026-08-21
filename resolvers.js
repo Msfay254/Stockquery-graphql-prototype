@@ -1,12 +1,13 @@
-const { products } = require('./data.js');
+const { getCachedProducts } = require('./warehouse.js');
 
 const resolvers = {
   Query: {
     products: () => {
-      return products;
+      return getCachedProducts();
     },
     product: (parent, args) => {
-      const found = products.find(p => p.id === args.id);
+      const currentProducts = getCachedProducts();
+      const found = currentProducts.find(p => p.id === args.id);
       if (!found) {
         throw new Error(`Product with id ${args.id} not found`);
       }
